@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentine! ❤️</title>
+
+    <style>
+        body{
+            margin: 0px;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(150deg,rgb(90, 185, 217),rgb(212, 0, 166));
+        }
+        .box{
+            background: white;
+            text-align: center;
+            padding: 30px 25px;
+            border: none;
+            border-radius: 25px;
+            width: 400px;
+        }
+        h1{
+            color: lightskyblue;
+            font-family:'Times New Roman', Times, serif ;
+        }
+        button{
+            background: hotpink;
+            color: white;
+            border-radius: 15px;
+            padding: 10px;
+            /* border: none; */
+            border-radius: 30px;
+            border-color: lightblue;
+            cursor:pointer;
+
+        }
+        #no{
+            background: whitesmoke;
+            color: black;
+            position: absolute;
+        }
+        p{
+            text-decoration: underline;
+            font-size: small;
+            font-family: Arial, Helvetica, sans-serif;
+            font-style:italic ;
+            font-weight: 300px;
+        }
+    </style>
+</head>
+<body>
+    <div id="box" class="box">
+        <h1> Heyy Dear ! </h1>
+        <h1>Will you be my Valentine? ❤️</h1>
+        
+        <button id="yes" onclick="yesclick()" ondblclick="doubleclick()">YES</button>
+        <button id="no" onmouseover="moveNo()" ontouchstart="moveNo()" >NO</button>
+        <p>The no button will be little bit shy... likes me!</p>
+        <p>Let's try </p>
+        
+    </div>
+
+    <script>
+        function moveNo() {
+            const no = document.getElementById("no");
+            no.style.top = Math.random()*80 + "vh";
+            no.style.left = Math.random()*80 +"vw";
+
+        }
+
+        function yesclick() {
+            document.getElementById("box").innerHTML=
+            "<h1> I knew youhhh ❤️!!!</h1>";
+            
+        }
+
+        // function doubleclick() {
+        //     document.getElementById("box").innerHTML = 
+        //     "<img src="" alt="hello">";
+        // }
+    </script>
+</body>
+</html>
